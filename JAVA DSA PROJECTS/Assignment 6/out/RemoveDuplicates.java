@@ -1,0 +1,1 @@
+//search for varivle inisde tree, if not there then add, else dont
